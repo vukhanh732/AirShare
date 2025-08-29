@@ -1,0 +1,20 @@
+# Get started from this template
+
+1) Extract the ZIP:
+   - airshare-starter.zip
+
+2) Install deps:
+   npm i
+
+3) Fill .env values (copy from .env.example).
+
+4) Run locally:
+   npm run dev
+
+5) Initialize Git and push:
+   git init
+   git add -A
+   git commit -m "feat: initial AirShare scaffold"
+   git branch -M main
+   git remote add origin https://github.com/<you>/airshare.git
+   git push -u origin main

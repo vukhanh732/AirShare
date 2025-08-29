@@ -1,0 +1,27 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/api/multipart/create"
+  to = "/.netlify/functions/multipart-create"
+  status = 200
+
+[[redirects]]
+  from = "/api/multipart/sign"
+  to = "/.netlify/functions/multipart-sign"
+  status = 200
+
+[[redirects]]
+  from = "/api/multipart/complete"
+  to = "/.netlify/functions/multipart-complete"
+  status = 200
+
+[[redirects]]
+  from = "/d/*"
+  to = "/.netlify/functions/download"
+  status = 200
